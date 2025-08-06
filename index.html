@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalkulator Matriks</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Kalkulator Matriks</h1>
+        
+        <div class="matrix-input-section">
+            <h2>Masukkan Ukuran Matriks</h2>
+            <div class="size-input">
+                <label>Baris: <input type="number" id="rows" min="1" max="10" value="3"></label>
+                <label>Kolom: <input type="number" id="cols" min="1" max="10" value="3"></label>
+                <button onclick="createMatrices()">Buat Matriks</button>
+            </div>
+        </div>
+
+        <div class="matrices-container" id="matricesContainer">
+            <div class="matrix-wrapper">
+                <h3>Matriks A</h3>
+                <div id="matrixA" class="matrix-input"></div>
+            </div>
+            
+            <div class="matrix-wrapper">
+                <h3>Matriks B</h3>
+                <div id="matrixB" class="matrix-input"></div>
+            </div>
+        </div>
+
+        <div class="operations-section">
+            <h2>Operasi Matriks</h2>
+            <div class="operations">
+                <button onclick="performOperation('add')">A + B</button>
+                <button onclick="performOperation('subtract')">A - B</button>
+                <button onclick="performOperation('multiply')">A × B</button>
+                <button onclick="performOperation('transposeA')">Transpose A</button>
+                <button onclick="performOperation('transposeB')">Transpose B</button>
+                <button onclick="performOperation('determinantA')">Determinan A</button>
+                <button onclick="performOperation('determinantB')">Determinan B</button>
+                <button onclick="performOperation('inverseA')">Invers A</button>
+                <button onclick="performOperation('inverseB')">Invers B</button>
+                <button onclick="clearAll()">Clear All</button>
+            </div>
+        </div>
+
+        <div class="result-section">
+            <h2>Hasil</h2>
+            <div id="result"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
